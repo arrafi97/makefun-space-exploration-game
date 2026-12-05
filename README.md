@@ -2,7 +2,7 @@
 
 [![SAMUDRA](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 [![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/arrafi97/makefun-space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/arrafi97/makefun-space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 An original space exploration game for the [make.fun bounty "Make the best space exploration game"](https://make.fun/bounty/best-space-exploration-game-20261204-1200) ($175, 50 paid places).
 
