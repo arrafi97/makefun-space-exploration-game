@@ -132,6 +132,8 @@ if (existsSync(join(here, 'screenshots'))) {
 
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
+  const dossierBytes = lstatSync(join(out, 'dossier.json')).size;
+  console.log(`main.ts: wrote dossier.json (${dossierBytes.toLocaleString('en-US')} bytes)`);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   const refusals = collectRefusals(out);
