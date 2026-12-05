@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SAMUDRA — Survey the Star Ocean</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070b1e;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    display: block;
+    background: #070b1e;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+<script type="module">
+  // Screenshot mode loads the deterministic driver instead of the live loop.
+  if (new URLSearchParams(location.search).has('shot')) {
+    const m = await import('./src/shots.js');
+    void m;
+  }
+</script>
+</body>
+</html>
